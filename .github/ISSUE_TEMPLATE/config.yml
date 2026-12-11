@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://nolmu.com/security
+    about: Report security problems privately to support@nolmu.com, never in a public issue.
+  - name: Question about using Nolmu
+    url: https://docs.nolmu.com
+    about: The docs cover setup, the SDKs and the REST API. You can also write to support@nolmu.com.

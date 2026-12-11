@@ -1,0 +1,30 @@
+name: Bug report
+description: Something in an SDK doesn't work as documented.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: SDK and version
+      placeholder: nolmu 0.1.0 (Flutter), @nolmu/react-native 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: iOS 18.2 on iPhone 15, Android 15 on Pixel 8
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Leave out API keys and other secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: Steps, a code snippet or a link to a small example project.
