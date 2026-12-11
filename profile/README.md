@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="nolmu-dark.svg">
-    <img alt="Nolmu" src="nolmu-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nolmu/.github/main/profile/nolmu-dark.svg">
+    <img alt="Nolmu" src="https://raw.githubusercontent.com/nolmu/.github/main/profile/nolmu-light.svg" height="48">
   </picture>
 </p>
 
